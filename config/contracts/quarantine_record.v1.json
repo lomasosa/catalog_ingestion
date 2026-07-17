@@ -1,0 +1,51 @@
+{
+  "additionalProperties": false,
+  "contract_version": "quarantine-record.v1",
+  "properties": {
+    "capture_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "contract_version": {
+      "const": "quarantine-record.v1"
+    },
+    "evidence_ref": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "observation_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "quarantine_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "reason_code": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "scope": {
+      "enum": [
+        "capture",
+        "observation"
+      ]
+    }
+  },
+  "required": [
+    "quarantine_id",
+    "capture_id",
+    "reason_code",
+    "scope",
+    "evidence_ref",
+    "message",
+    "observation_id",
+    "contract_version"
+  ],
+  "title": "Quarantine Record",
+  "type": "object"
+}

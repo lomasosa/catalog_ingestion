@@ -1,0 +1,78 @@
+{
+  "captures": [
+    {
+      "capture_id": "cap-001",
+      "observed_at": "2026-01-15T12:00:00Z",
+      "path": "captures/cap-001.json",
+      "sha256": "588f901701779a94e6138d5a47b562950694ac87226b7af4254efdf72d2036d4",
+      "source_domain": "northstar-labs.example",
+      "source_location_ref": "location-northstar"
+    },
+    {
+      "capture_id": "cap-002",
+      "observed_at": "2026-01-15T12:05:00Z",
+      "path": "captures/cap-002.json",
+      "sha256": "d180f2f69f63d6bd9433f9a5c70e481517942e968e35862e4f8b90faf1076658",
+      "source_domain": "meridian-market.example",
+      "source_location_ref": "location-meridian"
+    },
+    {
+      "capture_id": "cap-003",
+      "observed_at": "2026-01-15T12:10:00Z",
+      "path": "captures/cap-003.json",
+      "sha256": "ff77b828193d56af705960bea26cfe09ac09c3f2cc188602fa8dbfb619aadd39",
+      "source_domain": "harbor-catalog.example",
+      "source_location_ref": "location-harbor"
+    },
+    {
+      "capture_id": "cap-004",
+      "observed_at": "2026-01-15T12:15:00Z",
+      "path": "captures/cap-004.json",
+      "sha256": "579eb32c257c95a30273afa62c7ef8b02ce7b222ba70e51f879e4a2e822a3c33",
+      "source_domain": "northstar-labs.example",
+      "source_location_ref": "location-northstar"
+    },
+    {
+      "capture_id": "cap-005",
+      "observed_at": "2026-01-15T12:20:00Z",
+      "path": "captures/cap-005.json",
+      "sha256": "01018920eb7b194ca66478c01609af7cd764ab5c1187b22a4a361c39f1fca45c",
+      "source_domain": "edge-missing.example",
+      "source_location_ref": "location-missing"
+    },
+    {
+      "capture_id": "cap-006",
+      "observed_at": "2026-01-15T12:25:00Z",
+      "path": "captures/cap-006.json",
+      "sha256": "8a05bcec2a8ef40f874b028b8aab9622cfa0a01d80ea5c956a4b84ce03c5d011",
+      "source_domain": "edge-drift.example",
+      "source_location_ref": "location-drift"
+    },
+    {
+      "capture_id": "cap-007",
+      "observed_at": "2026-01-15T12:30:00Z",
+      "path": "captures/cap-007.json",
+      "sha256": "6e2bf83f90361c3d4396f145260e762156819b835e2ba38f4d3e348c3b2152dd",
+      "source_domain": "edge-conflict.example",
+      "source_location_ref": "location-conflict"
+    },
+    {
+      "capture_id": "cap-008",
+      "observed_at": "2026-01-15T12:35:00Z",
+      "path": "captures/cap-008.json",
+      "sha256": "5dd8e258b2fe5c3fe551a61ccc4dd53796f8980f8f4fe3ceb903eaad68a623b9",
+      "source_domain": "edge-malformed.example",
+      "source_location_ref": "location-malformed"
+    },
+    {
+      "capture_id": "cap-009",
+      "observed_at": "2026-01-15T12:40:00Z",
+      "path": "captures/cap-009.json",
+      "sha256": "54545a47c55ca2aff8fed3a6d1d933b25605b6656c601895750c23da11fad5ed",
+      "source_domain": "edge-version.example",
+      "source_location_ref": "location-version"
+    }
+  ],
+  "fixture_set_id": "synthetic-electronics-v1",
+  "schema_version": "fixture-index.v1"
+}

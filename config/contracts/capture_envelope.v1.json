@@ -1,0 +1,56 @@
+{
+  "additionalProperties": false,
+  "contract_version": "capture-envelope.v1",
+  "properties": {
+    "capture_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "contract_version": {
+      "const": "capture-envelope.v1"
+    },
+    "fixture_set_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "media_type": {
+      "const": "application/json"
+    },
+    "observed_at": {
+      "format": "date-time",
+      "type": "string"
+    },
+    "payload_checksum": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "payload_ref": {
+      "type": "string"
+    },
+    "source_domain": {
+      "pattern": "^[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.example$",
+      "type": "string"
+    },
+    "source_kind": {
+      "const": "local_fixture"
+    },
+    "source_location_ref": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "capture_id",
+    "source_location_ref",
+    "source_domain",
+    "observed_at",
+    "payload_ref",
+    "payload_checksum",
+    "fixture_set_id",
+    "contract_version",
+    "media_type",
+    "source_kind"
+  ],
+  "title": "Capture Envelope",
+  "type": "object"
+}

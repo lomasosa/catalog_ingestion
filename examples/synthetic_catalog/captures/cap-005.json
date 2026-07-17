@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "brand": "Example Labs",
+      "category": "computer accessories",
+      "model_number": "EX-10",
+      "name": "Incomplete Example Device",
+      "offer": {
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "missing-amount-001",
+      "specifications": {
+        "purpose": "failure-path fixture"
+      },
+      "variant": "test"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "edge-missing.example",
+    "external_ref": "location-missing",
+    "name": "Missing Field Example"
+  }
+}

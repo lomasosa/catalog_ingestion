@@ -1,0 +1,68 @@
+{
+  "additionalProperties": false,
+  "contract_version": "catalog-item.v1",
+  "properties": {
+    "brand_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "canonical_name": {
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "audio",
+        "computer accessories",
+        "displays",
+        "keyboards",
+        "networking",
+        "pointing devices",
+        "storage"
+      ]
+    },
+    "contract_version": {
+      "const": "catalog-item.v1"
+    },
+    "item_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "model_number": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "specifications": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "review"
+      ]
+    },
+    "variant": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "item_id",
+    "canonical_name",
+    "brand_id",
+    "category",
+    "model_number",
+    "variant",
+    "specifications",
+    "status",
+    "contract_version"
+  ],
+  "title": "Catalog Item",
+  "type": "object"
+}

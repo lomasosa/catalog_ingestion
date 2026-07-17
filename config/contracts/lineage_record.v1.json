@@ -1,0 +1,50 @@
+{
+  "additionalProperties": false,
+  "contract_version": "lineage-record.v1",
+  "properties": {
+    "capture_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "contract_version": {
+      "const": "lineage-record.v1"
+    },
+    "evidence_ref": {
+      "type": "string"
+    },
+    "input_checksum": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "lineage_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "observation_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "output_dataset": {
+      "enum": [
+        "silver_catalog_items",
+        "silver_offers"
+      ]
+    },
+    "output_record_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "lineage_id",
+    "output_dataset",
+    "output_record_id",
+    "capture_id",
+    "observation_id",
+    "evidence_ref",
+    "input_checksum",
+    "contract_version"
+  ],
+  "title": "Lineage Record",
+  "type": "object"
+}

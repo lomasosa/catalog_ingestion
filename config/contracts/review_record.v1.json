@@ -1,0 +1,54 @@
+{
+  "additionalProperties": false,
+  "contract_version": "review-record.v1",
+  "properties": {
+    "candidate_refs": {
+      "items": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "contract_version": {
+      "const": "review-record.v1"
+    },
+    "entity_type": {
+      "enum": [
+        "catalog_item",
+        "source_record"
+      ]
+    },
+    "evidence_refs": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "reason_code": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "review_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "open",
+        "resolved",
+        "dismissed"
+      ]
+    }
+  },
+  "required": [
+    "review_id",
+    "entity_type",
+    "reason_code",
+    "candidate_refs",
+    "evidence_refs",
+    "status",
+    "contract_version"
+  ],
+  "title": "Review Record",
+  "type": "object"
+}

@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "brand": "Example Labs",
+      "category": "computer accessories",
+      "model_number": "EX-30",
+      "name": "Conflict Example Dock",
+      "offer": {
+        "amount": "49.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "conflict-key-001",
+      "specifications": {
+        "ports": "four"
+      },
+      "variant": "test-a"
+    },
+    {
+      "brand": "Example Labs",
+      "category": "computer accessories",
+      "model_number": "EX-31",
+      "name": "Conflict Example Dock Plus",
+      "offer": {
+        "amount": "69.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "conflict-key-001",
+      "specifications": {
+        "ports": "six"
+      },
+      "variant": "test-b"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "edge-conflict.example",
+    "external_ref": "location-conflict",
+    "name": "Duplicate Conflict Example"
+  }
+}

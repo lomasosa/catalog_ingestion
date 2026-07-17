@@ -1,0 +1,23 @@
+{
+  "contract_version": "run-summary.v1",
+  "counts": {
+    "accepted_observations": 13,
+    "brands": 7,
+    "bronze_observations": 13,
+    "captures": 9,
+    "catalog_items": 7,
+    "duplicate_suppressed": 1,
+    "extraction_failures": 4,
+    "lineage_records": 20,
+    "offers": 10,
+    "quality_failures": 0,
+    "quarantines": 6,
+    "reviews": 1,
+    "source_locations": 3
+  },
+  "data_digest": "1f009abc7cfa929d2506500c05d1bf85adaff816d5963b19fa98a13afd1833c8",
+  "fixture_set_id": "synthetic-electronics-v1",
+  "input_digest": "e1d11db2a745318bdc02539c49e9359b02cb53bd9495620e8f091343643276b8",
+  "pipeline_contract_version": "catalog-ingestion.v1",
+  "run_id": "run-8ea7d48b8406e3a85659"
+}

@@ -1,0 +1,41 @@
+{
+  "allowed_availability": [
+    "backorder",
+    "in_stock",
+    "out_of_stock"
+  ],
+  "allowed_categories": [
+    "audio",
+    "computer accessories",
+    "displays",
+    "keyboards",
+    "networking",
+    "pointing devices",
+    "storage"
+  ],
+  "allowed_currency": [
+    "USD"
+  ],
+  "capture_failure_mode": "capture_atomic",
+  "contract_version": "quality-policy.v1",
+  "duplicate_policy": {
+    "conflicting_capture_scoped_key": "quarantine_and_review",
+    "exact_duplicate": "retain_first_by_observation_id"
+  },
+  "required_item_fields": [
+    "source_record_id",
+    "name",
+    "brand",
+    "category",
+    "model_number",
+    "variant",
+    "specifications",
+    "offer"
+  ],
+  "resolution_policy": {
+    "hidden_dictionaries": false,
+    "method": "normalized_exact_keys",
+    "probabilistic_scoring": false
+  },
+  "strict_schema": true
+}

@@ -1,0 +1,3 @@
+{"contract_version":"source-location.v1","domain":"northstar-labs.example","external_ref":"location-northstar","name":"Northstar Demo Store","source_location_id":"location-110c8911961f41372d86"}
+{"contract_version":"source-location.v1","domain":"meridian-market.example","external_ref":"location-meridian","name":"Meridian Demo Market","source_location_id":"location-8ab671052229541d11cd"}
+{"contract_version":"source-location.v1","domain":"harbor-catalog.example","external_ref":"location-harbor","name":"Harbor Demo Catalog","source_location_id":"location-c0012e9d6005fc98512b"}

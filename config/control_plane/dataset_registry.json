@@ -1,0 +1,77 @@
+{
+  "contract_version": "dataset-registry.v1",
+  "datasets": [
+    {
+      "artifact": "raw/capture_manifest.jsonl",
+      "layer": "raw",
+      "name": "raw_capture_manifest",
+      "primary_key": [
+        "capture_id"
+      ]
+    },
+    {
+      "artifact": "bronze/observations.jsonl",
+      "layer": "bronze",
+      "name": "bronze_observations",
+      "primary_key": [
+        "observation_id"
+      ]
+    },
+    {
+      "artifact": "silver/source_locations.jsonl",
+      "layer": "silver",
+      "name": "silver_source_locations",
+      "primary_key": [
+        "source_location_id"
+      ]
+    },
+    {
+      "artifact": "silver/brands.jsonl",
+      "layer": "silver",
+      "name": "silver_brands",
+      "primary_key": [
+        "brand_id"
+      ]
+    },
+    {
+      "artifact": "silver/catalog_items.jsonl",
+      "layer": "silver",
+      "name": "silver_catalog_items",
+      "primary_key": [
+        "item_id"
+      ]
+    },
+    {
+      "artifact": "silver/offers.jsonl",
+      "layer": "silver",
+      "name": "silver_offers",
+      "primary_key": [
+        "offer_id"
+      ]
+    },
+    {
+      "artifact": "silver/lineage.jsonl",
+      "layer": "silver",
+      "name": "silver_lineage",
+      "primary_key": [
+        "lineage_id"
+      ]
+    },
+    {
+      "artifact": "quarantine/records.jsonl",
+      "layer": "quarantine",
+      "name": "quarantine_records",
+      "primary_key": [
+        "quarantine_id"
+      ]
+    },
+    {
+      "artifact": "control/reviews.jsonl",
+      "layer": "control",
+      "name": "review_records",
+      "primary_key": [
+        "review_id"
+      ]
+    }
+  ]
+}

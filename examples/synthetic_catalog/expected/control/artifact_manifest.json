@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "byte_count": 10392,
+      "record_count": 13,
+      "relative_path": "bronze/observations.jsonl",
+      "sha256": "b9e4db2694f9b91c3c7db07d0ef1c21c1a0eaec3b16548532b8aa2594ab0d82f"
+    },
+    {
+      "byte_count": 322,
+      "record_count": 1,
+      "relative_path": "control/reviews.jsonl",
+      "sha256": "795c25a51c3bfbc1b674a92524a9e9e31c1b5552f07d2811a45128d2a3e38f7b"
+    },
+    {
+      "byte_count": 699,
+      "record_count": 1,
+      "relative_path": "control/run_summary.json",
+      "sha256": "20c3cbefb82c56c0d28d761e9256aa5327a39000a980b59c0becd323bf7c9a4b"
+    },
+    {
+      "byte_count": 5792,
+      "record_count": 23,
+      "relative_path": "logs/events.jsonl",
+      "sha256": "cd36be65f247f2330cd835c5c1fb1b0e54113688fd882d6f9fb4eb6ee5bdf487"
+    },
+    {
+      "byte_count": 1848,
+      "record_count": 6,
+      "relative_path": "quarantine/records.jsonl",
+      "sha256": "978eb26acc8b36796373b2bab9a18064f211ea12af964b8bce1418385ff8f309"
+    },
+    {
+      "byte_count": 3732,
+      "record_count": 9,
+      "relative_path": "raw/capture_manifest.jsonl",
+      "sha256": "01e50cfa6ddb92b251b40f28b3abe5f06440f230d1aa1245281de7006f696d35"
+    },
+    {
+      "byte_count": 887,
+      "record_count": 7,
+      "relative_path": "silver/brands.jsonl",
+      "sha256": "eae4be7ca326716af8b1eada49375e19be69adf7d4af3bc9132381edb5a18217"
+    },
+    {
+      "byte_count": 2292,
+      "record_count": 7,
+      "relative_path": "silver/catalog_items.jsonl",
+      "sha256": "d671f2407a33332d1c8b17cc5ad4450a21049eea681b7a8db27c6f6eb5cd5517"
+    },
+    {
+      "byte_count": 7340,
+      "record_count": 20,
+      "relative_path": "silver/lineage.jsonl",
+      "sha256": "3a4f4e43853cffccb517e89f3a75fec3040e482db60717123e3869aac46d8d24"
+    },
+    {
+      "byte_count": 3052,
+      "record_count": 10,
+      "relative_path": "silver/offers.jsonl",
+      "sha256": "a9e56732bfb04aa0bd663cb5031867f234b8bbd9dd209619748a6b18795a6edc"
+    },
+    {
+      "byte_count": 581,
+      "record_count": 3,
+      "relative_path": "silver/source_locations.jsonl",
+      "sha256": "f006898b2aba696abd0cc9cb5b11063ce2a72918c04c41752eeb800619a2340f"
+    }
+  ],
+  "contract_version": "artifact-manifest.v1",
+  "data_digest": "1f009abc7cfa929d2506500c05d1bf85adaff816d5963b19fa98a13afd1833c8",
+  "fixture_set_id": "synthetic-electronics-v1",
+  "input_digest": "e1d11db2a745318bdc02539c49e9359b02cb53bd9495620e8f091343643276b8",
+  "release_digest": "d8c0eb370419cb5c095dc2f9484d356809f54e5d26818aa122e04b663b3b0130",
+  "run_id": "run-8ea7d48b8406e3a85659"
+}

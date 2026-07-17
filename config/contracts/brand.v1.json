@@ -1,0 +1,27 @@
+{
+  "additionalProperties": false,
+  "contract_version": "brand.v1",
+  "properties": {
+    "brand_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "canonical_name": {
+      "type": "string"
+    },
+    "contract_version": {
+      "const": "brand.v1"
+    },
+    "normalized_name": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "brand_id",
+    "canonical_name",
+    "normalized_name",
+    "contract_version"
+  ],
+  "title": "Brand",
+  "type": "object"
+}

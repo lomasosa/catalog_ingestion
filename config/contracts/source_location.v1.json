@@ -1,0 +1,33 @@
+{
+  "additionalProperties": false,
+  "contract_version": "source-location.v1",
+  "properties": {
+    "contract_version": {
+      "const": "source-location.v1"
+    },
+    "domain": {
+      "pattern": "^[a-z0-9-]+(?:\\.[a-z0-9-]+)*\\.example$",
+      "type": "string"
+    },
+    "external_ref": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source_location_id": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "source_location_id",
+    "external_ref",
+    "name",
+    "domain",
+    "contract_version"
+  ],
+  "title": "Source Location",
+  "type": "object"
+}

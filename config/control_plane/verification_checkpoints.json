@@ -1,0 +1,30 @@
+{
+  "checkpoints": [
+    {
+      "command": "PYTHONPATH=src python -m unittest discover -s tests -p 'test_*.py'",
+      "id": "VER-001",
+      "name": "unit-integration-contract-tests"
+    },
+    {
+      "command": "PYTHONPATH=src python scripts/verify_public_release.py",
+      "id": "VER-002",
+      "name": "public-release-scan"
+    },
+    {
+      "command": "PYTHONPATH=src python -m catalog_ingestion demo --output ./build/demo",
+      "id": "VER-003",
+      "name": "deterministic-demo"
+    },
+    {
+      "command": "PYTHONPATH=src python -m catalog_ingestion replay --output ./build/demo",
+      "id": "VER-004",
+      "name": "idempotent-replay"
+    },
+    {
+      "command": "python -m pip wheel . --no-deps --no-build-isolation --wheel-dir ./wheelhouse",
+      "id": "VER-005",
+      "name": "offline-wheel"
+    }
+  ],
+  "contract_version": "verification-checkpoints.v1"
+}

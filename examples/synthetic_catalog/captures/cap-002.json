@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "brand": "Northstar",
+      "category": "pointing devices",
+      "model_number": "NW-100",
+      "name": "Northstar Wireless Mouse",
+      "offer": {
+        "amount": "37.99",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "mouse-alt-884",
+      "specifications": {
+        "buttons": "six",
+        "connectivity": "2.4 GHz",
+        "sensor": "1600 DPI"
+      },
+      "variant": "graphite"
+    },
+    {
+      "brand": "Atlas",
+      "category": "audio",
+      "model_number": "AN-40",
+      "name": "Atlas Noise-Canceling Headphones",
+      "offer": {
+        "amount": "179.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "atlas-audio-044",
+      "specifications": {
+        "battery_hours": "40",
+        "connectivity": "Bluetooth",
+        "microphones": "four"
+      },
+      "variant": "midnight"
+    },
+    {
+      "brand": "Juniper",
+      "category": "storage",
+      "model_number": "JS-2T",
+      "name": "Juniper Portable SSD",
+      "offer": {
+        "amount": "149.95",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "juniper-storage-220",
+      "specifications": {
+        "capacity": "2 TB",
+        "enclosure": "aluminum",
+        "interface": "USB 3.2"
+      },
+      "variant": "2 TB"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "meridian-market.example",
+    "external_ref": "location-meridian",
+    "name": "Meridian Demo Market"
+  }
+}

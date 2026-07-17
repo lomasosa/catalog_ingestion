@@ -1,0 +1,27 @@
+{
+  "items": [
+    {
+      "brand": "Example Labs",
+      "category": "computer accessories",
+      "internal_rank": 7,
+      "model_number": "EX-20",
+      "name": "Drift Example Adapter",
+      "offer": {
+        "amount": "12.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "drift-field-001",
+      "specifications": {
+        "purpose": "drift-path fixture"
+      },
+      "variant": "test"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "edge-drift.example",
+    "external_ref": "location-drift",
+    "name": "Schema Drift Example"
+  }
+}
