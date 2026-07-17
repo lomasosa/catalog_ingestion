@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "brand": "Meridian",
+      "category": "keyboards",
+      "model_number": "MK-87",
+      "name": "Meridian Mechanical Keyboard",
+      "offer": {
+        "amount": "86.50",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "keyboard-repeat-404",
+      "specifications": {
+        "connection": "USB-C",
+        "layout": "87 key",
+        "switch": "tactile"
+      },
+      "variant": "tactile"
+    },
+    {
+      "brand": "Meridian",
+      "category": "keyboards",
+      "model_number": "MK-87",
+      "name": "Meridian Mechanical Keyboard",
+      "offer": {
+        "amount": "86.50",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "keyboard-repeat-404",
+      "specifications": {
+        "connection": "USB-C",
+        "layout": "87 key",
+        "switch": "tactile"
+      },
+      "variant": "tactile"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "northstar-labs.example",
+    "external_ref": "location-northstar",
+    "name": "Northstar Demo Store"
+  }
+}

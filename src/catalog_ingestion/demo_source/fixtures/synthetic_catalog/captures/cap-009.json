@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "brand": "Example Labs",
+      "category": "computer accessories",
+      "model_number": "EX-40",
+      "name": "Future Version Example",
+      "offer": {
+        "amount": "10.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "future-version-001",
+      "specifications": {
+        "purpose": "version-path fixture"
+      },
+      "variant": "test"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v2",
+  "source_location": {
+    "domain": "edge-version.example",
+    "external_ref": "location-version",
+    "name": "Version Example"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "brand": "Harbor",
+      "category": "computer accessories",
+      "model_number": "HU-7",
+      "name": "Harbor USB-C Hub",
+      "offer": {
+        "amount": "54.25",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "hub-alt-741",
+      "specifications": {
+        "display_output": "4K",
+        "ports": "seven",
+        "power_delivery": "100 W"
+      },
+      "variant": "slate"
+    },
+    {
+      "brand": "Solstice",
+      "category": "networking",
+      "model_number": "SW6-4",
+      "name": "Solstice Wi-Fi 6 Router",
+      "offer": {
+        "amount": "129.00",
+        "availability": "in_stock",
+        "currency": "USD"
+      },
+      "source_record_id": "solstice-router-600",
+      "specifications": {
+        "ethernet_ports": "four",
+        "security": "WPA3",
+        "streams": "four"
+      },
+      "variant": "dual-band"
+    },
+    {
+      "brand": "Lumen",
+      "category": "displays",
+      "model_number": "LM-27Q",
+      "name": "Lumen 27-inch Monitor",
+      "offer": {
+        "amount": "249.00",
+        "availability": "backorder",
+        "currency": "USD"
+      },
+      "source_record_id": "lumen-display-027",
+      "specifications": {
+        "panel": "IPS",
+        "refresh_rate": "100 Hz",
+        "resolution": "2560 x 1440"
+      },
+      "variant": "matte"
+    }
+  ],
+  "schema_version": "synthetic-catalog.v1",
+  "source_location": {
+    "domain": "harbor-catalog.example",
+    "external_ref": "location-harbor",
+    "name": "Harbor Demo Catalog"
+  }
+}
